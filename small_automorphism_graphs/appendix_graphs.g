@@ -4,7 +4,7 @@
 # Each graph is given by its proper, Aut-invariant d-edge-colouring: the
 # colour classes M_1, ..., M_d are perfect matchings whose union is E(Gamma).
 #
-# Usage:   Read("appendix_examples/appendix_graphs.g");
+# Usage:   Read("small_automorphism_graphs/appendix_graphs.g");
 #          VerifyAppendixExamples();
 
 if LoadPackage("digraphs") = fail then
